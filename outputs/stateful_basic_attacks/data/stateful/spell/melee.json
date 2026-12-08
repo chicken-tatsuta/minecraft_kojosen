@@ -1,0 +1,61 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 0.0,
+  "range_mechanic": "MELEE",
+  "tier": 0,
+  "active": {
+    "cast": {
+      "duration": 0
+    }
+  },
+  "target": {
+    "type": "NONE"
+  },
+  "deliver": {
+    "type": "MELEE",
+    "melee": {
+      "attacks": [
+        {
+          "attack_speed_multiplier": 2.0,
+          "delay": 0.3,
+          "hitbox": {
+            "height": 0.2,
+            "roll": 45.0,
+            "arc": 90.0
+          },
+          "animation": {
+            "id": "spell_engine:weapon_twinstrike_slash_1"
+          },
+          "swing_sound": {
+            "id": "spell_engine:weapon_sword_swing"
+          }
+        },
+        {
+          "attack_speed_multiplier": 2.0,
+          "delay": 0.3,
+          "additional_strike_delay": 0.2,
+          "hitbox": {
+            "height": 0.2,
+            "roll": -45.0,
+            "arc": 90.0
+          },
+          "animation": {
+            "id": "spell_engine:weapon_twinstrike_slash_2"
+          },
+          "swing_sound": {
+            "id": "spell_engine:weapon_sword_swing"
+          }
+        }
+      ]
+    }
+  },
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 8,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

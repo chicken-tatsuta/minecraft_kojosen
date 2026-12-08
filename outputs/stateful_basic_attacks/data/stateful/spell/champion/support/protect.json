@@ -1,0 +1,70 @@
+{
+  "school": "spell_power:healing",
+  "range": 16,
+  "tier": 0,
+  "group": "paladin_protection",
+  "active": {
+    "cast": {
+      "duration": 0.5,
+      "animation": {
+        "id": "spell_engine:one_handed_healing_charge"
+      }
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "paladins:divine_protection",
+          "duration": 5,
+          "amplifier_power_multiplier": 0,
+          "amplifier_cap": 0,
+          "amplifier": 0
+        }
+      },
+      "visuals": {
+        "particles": [
+          {
+            "id": "spell_engine:magic_holy",
+            "appearance": {
+              "color": 4294954239,
+              "motion": "DECELERATE"
+            },
+            "batch": {
+              "count": 40.0,
+              "shape": "SPHERE",
+              "anchor": "ENTITY",
+              "min_speed": 0.2,
+              "max_speed": 0.2
+            }
+          }
+        ]
+      },
+      "sound": {
+        "id": "paladins:divine_protection_release"
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 7,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "required": true,
+      "use_caster_as_fallback": false
+    }
+  }
+}

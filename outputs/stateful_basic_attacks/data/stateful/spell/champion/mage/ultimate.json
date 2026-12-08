@@ -1,0 +1,239 @@
+{
+  "school": "spell_power:fire",
+  "range": 40,
+  "tier": 0,
+  "group": "fire_conflagration",
+  "active": {
+    "cast": {
+      "duration": 1.6,
+      "animation": {
+        "id": "spell_engine:one_handed_projectile_charge"
+      },
+      "sound": {
+        "id": "spell_engine:generic_fire_casting",
+        "randomness": 0.0
+      },
+      "particles": [
+        {
+          "id": "spell_engine:flame",
+          "appearance": {},
+          "batch": {
+            "count": 1.0,
+            "shape": "PIPE",
+            "anchor": "ENTITY",
+            "vertical_origin": 0.1,
+            "min_speed": 0.05,
+            "max_speed": 0.1,
+            "width_factor": 2.0
+          }
+        }
+      ]
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    },
+    "sound": {
+      "id": "wizards:fire_meteor_release"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "sticky": true
+    }
+  },
+  "deliver": {
+    "type": "METEOR",
+    "meteor": {
+      "launch_radius": 8,
+      "launch_properties": {
+        "velocity": 0.9,
+        "extra_launch_count": 11,
+        "extra_launch_delay": 4
+      },
+      "projectile": {
+        "client_data": {
+          "light_level": 15,
+          "travel_particles": [
+            {
+              "id": "spell_engine:flame",
+              "appearance": {},
+              "batch": {
+                "count": 6,
+                "shape": "CIRCLE",
+                "anchor": "ENTITY",
+                "alignment": "LOOK",
+                "max_speed": 0.1
+              }
+            },
+            {
+              "id": "smoke",
+              "appearance": {},
+              "batch": {
+                "count": 2,
+                "shape": "CIRCLE",
+                "anchor": "ENTITY",
+                "alignment": "LOOK",
+                "min_speed": 0.1,
+                "max_speed": 0.3
+              }
+            },
+            {
+              "id": "campfire_cosy_smoke",
+              "appearance": {},
+              "batch": {
+                "count": 1,
+                "shape": "CIRCLE",
+                "anchor": "ENTITY",
+                "alignment": "LOOK",
+                "max_speed": 0.05
+              }
+            }
+          ],
+          "composite_model": {
+            "models": [
+              {
+                "fx": {
+                  "model_id": "wizards:spell_projectile/fire_meteor",
+                  "scale": 2.8
+                }
+              }
+            ]
+          }
+        },
+        "homing_angle": 0,
+        "divergence": 0
+      },
+      "launch_height": 24,
+      "follow_target_requires_sequence": 0,
+      "divergence_requires_sequence": 0,
+      "offset_requires_sequence": 3
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "knockback": 0.35,
+          "spell_power_coefficient": 2.6
+        }
+      },
+      "visuals": {
+        "particles": [
+          {
+            "id": "lava",
+            "appearance": {},
+            "batch": {
+              "count": 3.0,
+              "shape": "CIRCLE",
+              "anchor": "ENTITY",
+              "min_speed": 0.5,
+              "max_speed": 3.0
+            }
+          }
+        ]
+      },
+      "sound": {
+        "id": "wizards:fire_breath_impact"
+      }
+    }
+  ],
+  "area_impact": {
+    "radius": 4.5,
+    "area": {
+      "distance_dropoff": "SQUARED"
+    },
+    "visuals": {
+      "particles": [
+        {
+          "id": "lava",
+          "appearance": {},
+          "batch": {
+            "count": 30,
+            "shape": "CIRCLE",
+            "anchor": "ENTITY",
+            "min_speed": 1.5,
+            "max_speed": 6.0
+          }
+        },
+        {
+          "id": "flame",
+          "appearance": {},
+          "batch": {
+            "count": 70,
+            "shape": "SPHERE",
+            "anchor": "ENTITY",
+            "min_speed": 0.2,
+            "max_speed": 0.4
+          }
+        },
+        {
+          "id": "smoke",
+          "appearance": {},
+          "batch": {
+            "count": 40,
+            "shape": "SPHERE",
+            "anchor": "ENTITY",
+            "min_speed": 0.1,
+            "max_speed": 0.3
+          }
+        },
+        {
+          "id": "spell_engine:area_effect_473",
+          "appearance": {
+            "color": 4285137151,
+            "scale": 4.5,
+            "facing": "GROUND"
+          },
+          "batch": {
+            "count": 1,
+            "shape": "NONE",
+            "anchor": "GROUND"
+          }
+        },
+        {
+          "id": "minecraft:explosion_emitter",
+          "batch": {
+            "count": 1,
+            "shape": "NONE",
+            "anchor": "GROUND"
+          }
+        },
+        {
+          "id": "spell_engine:area_circle_1",
+          "appearance": {
+            "color": 4289741055,
+            "scale": 0.5,
+            "scale_multiplier": 12,
+            "scale_easing": "EASE_OUT_QUAD",
+            "playback_speed": 2,
+            "glow": true,
+            "facing": "GROUND"
+          },
+          "batch": {
+            "count": 1,
+            "shape": "NONE",
+            "anchor": "GROUND"
+          }
+        }
+      ]
+    },
+    "sound": {
+      "id": "minecraft:entity.generic.explode",
+      "volume": 2.5,
+      "pitch": 0.65
+    }
+  },
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 45,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 32,
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 0.33333333,
+          "knockback": 0.15,
+          "bypass_iframes": true
+        }
+      }
+    }
+  ]
+}

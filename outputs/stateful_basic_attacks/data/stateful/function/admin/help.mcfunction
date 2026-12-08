@@ -1,0 +1,3 @@
+tellraw @s {"text":"STATEFUL: game/setup,start,stop,reset,status | team/join_red,join_blue,leave,swap | field/set_red_spawn,set_blue_spawn,set_lobby,set_spectator | test/phase1/test_mode,normal_mode. Use /function stateful:<path>. Store private items before joining. Phase0 manual tests remain stateful:test/*; do not use them during matches."}
+tellraw @s {"text":"Phase2: /trigger sf2_pick set 1〜4 (チーム参加後)。champion/status, champion/reset, champion/test/enter, champion/test/exit, champion/test/targets, champion/test/stats"}
+tellraw @s {text:"Conquest拠点: /function stateful:point/help",color:"gold"}

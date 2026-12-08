@@ -1,0 +1,15 @@
+attribute @s minecraft:max_health base set 20
+attribute @s minecraft:movement_speed base set 0.1
+attribute @s minecraft:armor base set 2
+attribute @s minecraft:knockback_resistance base set 0
+attribute @s minecraft:attack_damage base set 2
+attribute @s minecraft:attack_speed base set 3
+attribute @s minecraft:entity_interaction_range base set 3
+attribute @s spell_power:arcane base set 6
+attribute @s spell_power:fire base set 6
+attribute @s spell_power:frost base set 6
+attribute @s spell_power:healing base set 1
+attribute @s spell_power:haste base set 110
+attribute @s spell_power:critical_chance base set 100
+attribute @s spell_power:critical_damage base set 100
+attribute @s spell_power:generic base set 100

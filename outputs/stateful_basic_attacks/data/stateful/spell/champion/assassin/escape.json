@@ -1,0 +1,46 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 15.0,
+  "tier": 1,
+  "active": {
+    "cast": {
+      "duration": 0,
+      "haste_affected": false,
+      "movement_speed": 1
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:weapon_dual_throw"
+    },
+    "sound": {
+      "id": "spell_engine:weapon_dagger_throw"
+    }
+  },
+  "target": {
+    "type": "CASTER"
+  },
+  "deliver": {
+    "type": "DIRECT"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "handler": "stateful:returning_blade",
+          "intent": "HELPFUL"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 8,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

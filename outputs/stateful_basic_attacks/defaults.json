@@ -1,0 +1,10 @@
+{
+  "tickets": 30,
+  "death_penalty": 1,
+  "respawn_seconds": 8,
+  "time_seconds": 1200,
+  "countdown_seconds": 5,
+  "team_size": 3,
+  "test_mode": 0,
+  "allow_duplicates": 0
+}

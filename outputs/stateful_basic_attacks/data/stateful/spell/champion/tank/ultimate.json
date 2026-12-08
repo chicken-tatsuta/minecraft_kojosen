@@ -1,0 +1,149 @@
+{
+  "school": "spell_power:frost",
+  "range": 9,
+  "tier": 0,
+  "group": "frost_hoar",
+  "active": {
+    "cast": {
+      "duration": 0.8,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      },
+      "sound": {
+        "id": "spell_engine:generic_frost_casting",
+        "randomness": 0.0
+      },
+      "particles": [
+        {
+          "id": "spell_engine:snowflake",
+          "appearance": {},
+          "batch": {
+            "count": 0.5,
+            "shape": "PIPE",
+            "anchor": "ENTITY",
+            "min_speed": 0.1,
+            "max_speed": 0.2,
+            "width_factor": 2.0
+          }
+        }
+      ],
+      "start_sound": {
+        "id": "minecraft:block.beacon.power_select",
+        "volume": 0.65,
+        "pitch": 0.8
+      },
+      "movement_speed": 0.7
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    },
+    "visuals": {
+      "particles": [
+        {
+          "id": "spell_engine:snowflake",
+          "appearance": {
+            "color": 1358926079
+          },
+          "batch": {
+            "count": 130.0,
+            "shape": "CIRCLE",
+            "anchor": "ENTITY",
+            "min_speed": 0.2,
+            "max_speed": 0.6
+          }
+        },
+        {
+          "id": "spell_engine:frost_shard",
+          "appearance": {
+            "color": 1358926079
+          },
+          "batch": {
+            "count": 130.0,
+            "shape": "CIRCLE",
+            "anchor": "ENTITY",
+            "min_speed": 0.5,
+            "max_speed": 0.9
+          }
+        },
+        {
+          "id": "spell_engine:area_effect_293",
+          "appearance": {
+            "color": 1358926079,
+            "scale_with": "RANGE"
+          },
+          "batch": {
+            "count": 1.0,
+            "shape": "NONE",
+            "anchor": "GROUND"
+          }
+        }
+      ]
+    },
+    "sound": {
+      "id": "wizards:frost_nova_release"
+    }
+  },
+  "target": {
+    "type": "AREA",
+    "area": {
+      "vertical_range_multiplier": 0.5
+    }
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 4,
+          "knockback": 0.3
+        }
+      },
+      "visuals": {
+        "particles": [
+          {
+            "id": "spell_engine:magic_frost",
+            "appearance": {
+              "color": 3439329279,
+              "motion": "BURST"
+            },
+            "batch": {
+              "count": 30.0,
+              "shape": "SPHERE",
+              "anchor": "ENTITY",
+              "min_speed": 0.2,
+              "max_speed": 0.7
+            }
+          }
+        ]
+      },
+      "sound": {
+        "id": "wizards:frost_nova_damage_impact"
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "spell_engine:stun",
+          "duration": 1.5,
+          "amplifier": 0,
+          "apply_mode": "SET"
+        }
+      },
+      "sound": {
+        "id": "wizards:frost_nova_effect_impact"
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 40,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

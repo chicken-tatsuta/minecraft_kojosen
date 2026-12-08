@@ -1,0 +1,17 @@
+{
+  "type": "PASSIVE",
+  "school": "spell_power:fire",
+  "range": 0,
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 1,
+          "knockback": 0,
+          "bypass_iframes": true
+        }
+      }
+    }
+  ]
+}

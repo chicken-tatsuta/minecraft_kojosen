@@ -1,0 +1,1 @@
+{"required": true, "package": "net.stateful.basic.mixin", "compatibilityLevel": "JAVA_25", "mixins": ["PlayerAttackMixin", "ProjectileBlockMixin", "ProtectionFeedbackMixin", "ImmunityFeedbackMixin"], "injectors": {"defaultRequire": 1}}

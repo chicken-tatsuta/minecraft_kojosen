@@ -1,0 +1,1 @@
+{"required": true, "package": "net.stateful.hud.mixin", "compatibilityLevel": "JAVA_25", "mixins": ["SkillTraceMixin"], "client": ["HudMessagesAccessor", "LegacyBossMixin", "AvatarNameMixin", "NeatMixin"], "injectors": {"defaultRequire": 1}}

@@ -1,0 +1,76 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 3.5,
+  "tier": 0,
+  "group": "stateful_basic",
+  "target": {
+    "type": "AREA",
+    "cap": 1,
+    "area": {
+      "angle_degrees": 80,
+      "include_caster": false,
+      "distance_dropoff": "NONE",
+      "vertical_range_multiplier": 0.65
+    }
+  },
+  "deliver": {
+    "type": "DIRECT"
+  },
+  "impacts": [
+    {
+      "target_modifiers": [
+        {
+          "execute": "PASS",
+          "modifier": {
+            "critical_chance_bonus": -10000
+          }
+        }
+      ],
+      "action": {
+        "type": "DAMAGE",
+        "min_power": 1,
+        "max_power": 1,
+        "damage": {
+          "spell_power_coefficient": 1,
+          "knockback": 0,
+          "bypass_iframes": true
+        }
+      },
+      "sound": {
+        "id": "minecraft:entity.player.attack.strong"
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 0,
+      "haste_affected": false,
+      "hosting_item": false,
+      "attempt_duration": 0.45
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:weapon_twinstrike_slash_2",
+      "speed": 2
+    },
+    "sound": {
+      "id": "spell_engine:weapon_sword_swing"
+    },
+    "visuals": {
+      "particles": [
+        {
+          "id": "minecraft:sweep_attack",
+          "batch": {
+            "count": 1,
+            "shape": "NONE",
+            "anchor": "LAUNCH_POINT"
+          }
+        }
+      ]
+    }
+  },
+  "type": "PASSIVE"
+}

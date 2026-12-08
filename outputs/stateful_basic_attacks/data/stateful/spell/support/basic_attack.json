@@ -1,0 +1,111 @@
+{
+  "school": "spell_power:healing",
+  "range": 15,
+  "tier": 0,
+  "group": "stateful_basic",
+  "active": {
+    "cast": {
+      "duration": 0,
+      "haste_affected": false,
+      "movement_speed": 1
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "cap": 1,
+    "aim": {
+      "required": false,
+      "sticky": false
+    }
+  },
+  "deliver": {
+    "type": "PROJECTILE",
+    "projectile": {
+      "projectile": {
+        "client_data": {
+          "light_level": 10,
+          "travel_particles": [
+            {
+              "id": "spell_engine:magic_spell",
+              "appearance": {
+                "color": 4294962140,
+                "motion": "ASCEND"
+              },
+              "batch": {
+                "count": 1.0,
+                "shape": "CIRCLE",
+                "anchor": "ENTITY",
+                "alignment": "LOOK",
+                "min_speed": 0.05,
+                "max_speed": 0.1
+              }
+            }
+          ],
+          "composite_model": {
+            "models": [
+              {
+                "fx": {
+                  "model_id": "paladins:spell_projectile/lightwell_orb",
+                  "scale": 0.3
+                }
+              }
+            ]
+          }
+        },
+        "homing_angle": 0,
+        "homing_angles": [],
+        "divergence": 0
+      },
+      "launch_properties": {
+        "velocity": 1.5,
+        "extra_launch_count": 0,
+        "extra_launch_delay": 0
+      },
+      "inherit_shooter_velocity": false
+    }
+  },
+  "impacts": [
+    {
+      "target_modifiers": [
+        {
+          "execute": "PASS",
+          "modifier": {
+            "critical_chance_bonus": -10000
+          }
+        }
+      ],
+      "action": {
+        "type": "DAMAGE",
+        "min_power": 1,
+        "max_power": 1,
+        "damage": {
+          "spell_power_coefficient": 1.5,
+          "knockback": 0,
+          "bypass_iframes": true
+        }
+      },
+      "sound": {
+        "id": "paladins:holy_shock_damage"
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 0.7,
+      "haste_affected": false,
+      "hosting_item": false,
+      "attempt_duration": 0.7
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_projectile_release",
+      "speed": 1.8
+    },
+    "sound": {
+      "id": "wizards:arcane_missile_release"
+    }
+  }
+}

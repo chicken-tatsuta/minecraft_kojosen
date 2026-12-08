@@ -1,0 +1,29 @@
+execute unless items entity @s inventory.0 * run return run function stateful:champion/common/move/armor_feet_0
+execute unless items entity @s inventory.1 * run return run function stateful:champion/common/move/armor_feet_1
+execute unless items entity @s inventory.2 * run return run function stateful:champion/common/move/armor_feet_2
+execute unless items entity @s inventory.3 * run return run function stateful:champion/common/move/armor_feet_3
+execute unless items entity @s inventory.4 * run return run function stateful:champion/common/move/armor_feet_4
+execute unless items entity @s inventory.5 * run return run function stateful:champion/common/move/armor_feet_5
+execute unless items entity @s inventory.6 * run return run function stateful:champion/common/move/armor_feet_6
+execute unless items entity @s inventory.7 * run return run function stateful:champion/common/move/armor_feet_7
+execute unless items entity @s inventory.8 * run return run function stateful:champion/common/move/armor_feet_8
+execute unless items entity @s inventory.9 * run return run function stateful:champion/common/move/armor_feet_9
+execute unless items entity @s inventory.10 * run return run function stateful:champion/common/move/armor_feet_10
+execute unless items entity @s inventory.11 * run return run function stateful:champion/common/move/armor_feet_11
+execute unless items entity @s inventory.12 * run return run function stateful:champion/common/move/armor_feet_12
+execute unless items entity @s inventory.13 * run return run function stateful:champion/common/move/armor_feet_13
+execute unless items entity @s inventory.14 * run return run function stateful:champion/common/move/armor_feet_14
+execute unless items entity @s inventory.15 * run return run function stateful:champion/common/move/armor_feet_15
+execute unless items entity @s inventory.16 * run return run function stateful:champion/common/move/armor_feet_16
+execute unless items entity @s inventory.17 * run return run function stateful:champion/common/move/armor_feet_17
+execute unless items entity @s inventory.18 * run return run function stateful:champion/common/move/armor_feet_18
+execute unless items entity @s inventory.19 * run return run function stateful:champion/common/move/armor_feet_19
+execute unless items entity @s inventory.20 * run return run function stateful:champion/common/move/armor_feet_20
+execute unless items entity @s inventory.21 * run return run function stateful:champion/common/move/armor_feet_21
+execute unless items entity @s inventory.22 * run return run function stateful:champion/common/move/armor_feet_22
+execute unless items entity @s inventory.23 * run return run function stateful:champion/common/move/armor_feet_23
+execute unless items entity @s inventory.24 * run return run function stateful:champion/common/move/armor_feet_24
+execute unless items entity @s inventory.25 * run return run function stateful:champion/common/move/armor_feet_25
+execute unless items entity @s inventory.26 * run return run function stateful:champion/common/move/armor_feet_26
+scoreboard players set #safe sf2_rt 0
+tellraw @s {"text":"私物の退避先がありません。管理者に空きスロットの確保を依頼してください。","color":"red"}

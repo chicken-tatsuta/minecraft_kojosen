@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "cast": {
+      "trigger": "spell_engine:spell_cast",
+      "conditions": {
+        "spell": "stateful:aoe"
+      }
+    }
+  },
+  "rewards": {
+    "function": "stateful:test/cast/aoe"
+  }
+}

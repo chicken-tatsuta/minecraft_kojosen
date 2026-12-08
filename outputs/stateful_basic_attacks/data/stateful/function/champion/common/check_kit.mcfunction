@@ -1,0 +1,20 @@
+$execute unless items entity @s hotbar.0 *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:0}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s hotbar.1 *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:1}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s hotbar.2 *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:2}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s hotbar.3 *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:3}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s hotbar.4 *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:4}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s armor.head *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:5}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s armor.chest *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:6}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s armor.legs *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:7}] run scoreboard players set #valid_kit sf2_rt 0
+$execute unless items entity @s armor.feet *[minecraft:custom_data~{stateful_champion:1b,owner:$(pid),role:$(role),generation:$(gen),slot:8}] run scoreboard players set #valid_kit sf2_rt 0
+execute store result score @s sf2_items run clear @s *[minecraft:custom_data~{stateful_champion:1b}] 0
+execute unless score @s sf2_items matches 9 run scoreboard players set #valid_kit sf2_rt 0
+execute if score @s sf2_role matches 1 run function stateful:champion/assassin/check with storage stateful:tmp who
+execute if score @s sf2_role matches 2 run function stateful:champion/mage/check with storage stateful:tmp who
+execute if score @s sf2_role matches 3 run function stateful:champion/tank/check with storage stateful:tmp who
+execute if score @s sf2_role matches 4 run function stateful:champion/support/check with storage stateful:tmp who
+execute if items entity @s hotbar.5 * run scoreboard players set #valid_kit sf2_rt 0
+execute if items entity @s hotbar.6 * run scoreboard players set #valid_kit sf2_rt 0
+execute if items entity @s hotbar.7 * run scoreboard players set #valid_kit sf2_rt 0
+execute if items entity @s hotbar.8 * run scoreboard players set #valid_kit sf2_rt 0
+execute if items entity @s weapon.offhand * run scoreboard players set #valid_kit sf2_rt 0

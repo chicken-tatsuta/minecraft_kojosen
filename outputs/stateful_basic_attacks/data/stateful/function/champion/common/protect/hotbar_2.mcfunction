@@ -1,0 +1,29 @@
+execute unless items entity @s inventory.0 * run return run function stateful:champion/common/move/hotbar_2_0
+execute unless items entity @s inventory.1 * run return run function stateful:champion/common/move/hotbar_2_1
+execute unless items entity @s inventory.2 * run return run function stateful:champion/common/move/hotbar_2_2
+execute unless items entity @s inventory.3 * run return run function stateful:champion/common/move/hotbar_2_3
+execute unless items entity @s inventory.4 * run return run function stateful:champion/common/move/hotbar_2_4
+execute unless items entity @s inventory.5 * run return run function stateful:champion/common/move/hotbar_2_5
+execute unless items entity @s inventory.6 * run return run function stateful:champion/common/move/hotbar_2_6
+execute unless items entity @s inventory.7 * run return run function stateful:champion/common/move/hotbar_2_7
+execute unless items entity @s inventory.8 * run return run function stateful:champion/common/move/hotbar_2_8
+execute unless items entity @s inventory.9 * run return run function stateful:champion/common/move/hotbar_2_9
+execute unless items entity @s inventory.10 * run return run function stateful:champion/common/move/hotbar_2_10
+execute unless items entity @s inventory.11 * run return run function stateful:champion/common/move/hotbar_2_11
+execute unless items entity @s inventory.12 * run return run function stateful:champion/common/move/hotbar_2_12
+execute unless items entity @s inventory.13 * run return run function stateful:champion/common/move/hotbar_2_13
+execute unless items entity @s inventory.14 * run return run function stateful:champion/common/move/hotbar_2_14
+execute unless items entity @s inventory.15 * run return run function stateful:champion/common/move/hotbar_2_15
+execute unless items entity @s inventory.16 * run return run function stateful:champion/common/move/hotbar_2_16
+execute unless items entity @s inventory.17 * run return run function stateful:champion/common/move/hotbar_2_17
+execute unless items entity @s inventory.18 * run return run function stateful:champion/common/move/hotbar_2_18
+execute unless items entity @s inventory.19 * run return run function stateful:champion/common/move/hotbar_2_19
+execute unless items entity @s inventory.20 * run return run function stateful:champion/common/move/hotbar_2_20
+execute unless items entity @s inventory.21 * run return run function stateful:champion/common/move/hotbar_2_21
+execute unless items entity @s inventory.22 * run return run function stateful:champion/common/move/hotbar_2_22
+execute unless items entity @s inventory.23 * run return run function stateful:champion/common/move/hotbar_2_23
+execute unless items entity @s inventory.24 * run return run function stateful:champion/common/move/hotbar_2_24
+execute unless items entity @s inventory.25 * run return run function stateful:champion/common/move/hotbar_2_25
+execute unless items entity @s inventory.26 * run return run function stateful:champion/common/move/hotbar_2_26
+scoreboard players set #safe sf2_rt 0
+tellraw @s {"text":"私物の退避先がありません。管理者に空きスロットの確保を依頼してください。","color":"red"}

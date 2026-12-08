@@ -1,0 +1,90 @@
+{
+  "school": "spell_power:physical_melee",
+  "range": 12,
+  "tier": 0,
+  "group": "rogue_subtlety",
+  "active": {
+    "cast": {
+      "duration": 0.25,
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      },
+      "start_sound": {
+        "id": "rogues:shadow_step_depart",
+        "volume": 0.6,
+        "pitch": 1.2
+      }
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
+    },
+    "sound": {
+      "id": "rogues:shadow_step_depart"
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "required": true
+    },
+    "cap": 1
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "TELEPORT",
+        "teleport": {
+          "mode": "BEHIND_TARGET",
+          "intent": "HARMFUL",
+          "behind_target": {},
+          "depart": {
+            "particles": [
+              {
+                "id": "cloud",
+                "appearance": {},
+                "batch": {
+                  "count": 20.0,
+                  "shape": "SPHERE",
+                  "anchor": "ENTITY",
+                  "vertical_origin": 0.1,
+                  "min_speed": 0.05,
+                  "max_speed": 0.1,
+                  "pre_travel": 15.0,
+                  "invert": true
+                }
+              }
+            ]
+          },
+          "arrive": {
+            "particles": [
+              {
+                "id": "poof",
+                "appearance": {},
+                "batch": {
+                  "count": 10.0,
+                  "shape": "SPHERE",
+                  "anchor": "ENTITY",
+                  "vertical_origin": 0.1,
+                  "min_speed": 0.05,
+                  "max_speed": 0.1,
+                  "pre_travel": 2.0
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "cost": {
+    "durability": 0,
+    "exhaust": 0,
+    "cooldown": {
+      "duration": 6,
+      "haste_affected": false,
+      "hosting_item": false
+    }
+  }
+}

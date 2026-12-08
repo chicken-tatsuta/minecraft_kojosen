@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "cast": {
+      "trigger": "spell_engine:spell_cast",
+      "conditions": {
+        "spell": "stateful:champion/tank/guard"
+      }
+    }
+  },
+  "rewards": {
+    "function": "stateful:champion/test/cast/tank/guard"
+  }
+}

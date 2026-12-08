@@ -1,0 +1,11 @@
+{
+  "team_wipe": {
+    "subtitle": "subtitles.stateful_hud.team_wipe",
+    "sounds": [
+      {
+        "name": "stateful_hud:team_wipe",
+        "stream": false
+      }
+    ]
+  }
+}

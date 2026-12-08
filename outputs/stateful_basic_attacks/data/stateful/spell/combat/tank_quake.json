@@ -1,0 +1,26 @@
+{
+  "school": "spell_power:frost",
+  "range": 9,
+  "impacts": [
+    {
+      "action": {
+        "type": "DAMAGE",
+        "damage": {
+          "spell_power_coefficient": 1.5,
+          "knockback": 0.25
+        }
+      }
+    },
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:slowness",
+          "duration": 2,
+          "amplifier": 2,
+          "apply_mode": "SET"
+        }
+      }
+    }
+  ]
+}
